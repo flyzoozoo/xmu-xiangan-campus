@@ -1,0 +1,26 @@
+翔安校园地势资料来源 / Terrain data credits
+
+底图与足迹匹配  © OpenStreetMap contributors
+https://www.openstreetmap.org/copyright
+Open Database License 1.0  https://opendatacommons.org/licenses/odbl/1-0/
+
+沿轨光子测高  NASA ICESat-2 ATLAS ATL03 via OpenAltimetry
+T. A. Neumann, D. Hancock, J. Robbins, A. Gibbons, J. Lee, A. Brenner, D. Felikson,
+K. Harbeck, J. Saba, S. B. Luthcke, T. Rebold, A. Reese & T. Sutterley (2025).
+ATLAS/ICESat-2 L2A Global Geolocated Photon Data, ATL03 Version 7, Xiang’an subset.
+NASA NSIDC DAAC, Boulder, Colorado, USA. Accessed 2026-12-27.
+https://doi.org/10.5067/ATLAS/ATL03.007
+S. J. S. Khalsa, A. Borsa, V. Nandigam et al. (2020).
+OpenAltimetry — rapid analysis and visualization of Spaceborne altimeter data.
+Earth Science Informatics. https://doi.org/10.1007/s12145-020-00520-2
+
+大地水准面改正  NGA EGM2008, 2.5′ grid via OSGeo PROJ-data (Public Domain)
+https://github.com/OSGeo/PROJ-data/blob/master/us_nga/us_nga_README.txt
+
+工程资料与地物校核
+厦门大学，翔安校区军民水库和西埔水库大坝加固工程公开招标资料，2019。
+厦门市翔安区农业农村和水利局，第二批水利工程管理与保护范围划界成果公示，2026。
+厦门大学保卫部（处），翔安校区道路平面图，2024。
+同济大学建筑设计研究院，厦门大学翔安校区主楼群初步设计说明，公开预览。
+厦门大学建筑设计研究院有限公司，翔安校区中部学生食堂（思源餐厅）设计剖面。
+工程图解释、点位筛选与场景地形拟合由项目方完成。场景仅供漫游，不能用于测绘、设计或工程放样。

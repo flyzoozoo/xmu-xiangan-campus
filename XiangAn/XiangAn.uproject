@@ -1,0 +1,15 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.7",
+  "Category": "Architecture",
+  "Description": "Xiang'an Campus Walk",
+  "Modules": [{"Name": "XiangAn", "Type": "Runtime", "LoadingPhase": "Default"}],
+  "Plugins": [
+    {"Name": "PythonScriptPlugin", "Enabled": false},
+    {"Name": "AndroidFileServer", "Enabled": false},
+    {"Name": "UdpMessaging", "Enabled": false},
+    {"Name": "TcpMessaging", "Enabled": false},
+    {"Name": "OpenImageDenoise", "Enabled": false},
+    {"Name": "Niagara", "Enabled": true}
+  ]
+}
