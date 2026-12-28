@@ -46,10 +46,10 @@ int main(int argc,char** argv){
                 for(int k=0;k<100&&state.feet;++k)state.tick(ground,p,.016);
                 if(state.feet)++errors;
             }
-            if(std::abs(z-ground.height(p))>1.e-6 || bool(valid)!=ground.valid(p) ||
-               bool(sky)!=ground.flight(p) ||std::abs(ground.clearance(p)-cap)>1.e-6 ||
+            if(std::abs(z-ground.height(p))>1.e-6 || valid!=int(ground.valid(p)) ||
+               sky!=ground.flight(p) ||std::abs(ground.clearance(p)-cap)>1.e-6 ||
                std::abs(ground.headroom(p)-room)>1.e-6 || distance(q,to)>1.e-6 ||
-               q.lower!=to.lower||bool(jump)!=began||std::abs(peak-top)>1.e-6){
+               q.lower!=to.lower||jump!=int(began)||std::abs(peak-top)>1.e-6){
                 ++errors;if(errors<10)std::cerr<<"surface "<<n<<" at "<<p.x<<" "<<p.y<<'\n';
             }
         }
